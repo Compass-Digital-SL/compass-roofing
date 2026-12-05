@@ -2,7 +2,7 @@
 
 **"Built Above the Elements."** A premium, single-page roofing company landing page, built by [Compass Digital](https://compassdigital.space) as a portfolio concept. Halden Roofworks is fictional.
 
-Live: https://compass-roofing.vercel.app
+Live: https://compass-roofing-one.vercel.app (the `compass-roofing.vercel.app` subdomain belongs to an unrelated site)
 
 ## Stack
 
